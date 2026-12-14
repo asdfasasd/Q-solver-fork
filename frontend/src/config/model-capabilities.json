@@ -1769,14 +1769,12 @@
   },
   "glm-latest": {
     "provider": "~z-ai",
-    "name": "Z.ai: GLM Latest",
+    "name": "Z.ai: GLM Latest (free)",
     "description": "This model always redirects to the latest GLM model from Z.ai.",
-    "supports_image": true,
+    "supports_image": false,
     "context_length": 1048576,
     "inputs": [
-      "text",
-      "image",
-      "video"
+      "text"
     ],
     "outputs": [
       "text"
@@ -1797,7 +1795,7 @@
   },
   "glm-5.3": {
     "provider": "z-ai",
-    "name": "Z.ai: GLM 5.3 (batch)",
+    "name": "Z.ai: GLM 5.3 (free)",
     "description": "GLM-5.3 is a large-scale reasoning model from Z.ai, built for complex software engineering and long-horizon agent tasks. It supports text input and output with a 1M-token context window, and improves...",
     "supports_image": false,
     "context_length": 1048576,
