@@ -1,4 +1,61 @@
 {
+  "lyria-4": {
+    "provider": "google",
+    "name": "Google: Lyria 4",
+    "description": "Full-length songs are priced at $0.10 per song. Lyria 4 is Google's music generation model, available through the Gemini API. Generate full-length songs (45 seconds to 5 minutes) in 48...",
+    "supports_image": false,
+    "context_length": 1048576,
+    "inputs": [
+      "text",
+      "audio"
+    ],
+    "outputs": [
+      "text",
+      "audio"
+    ]
+  },
+  "juice-1": {
+    "provider": "juice",
+    "name": "MagicPath: Juice 1",
+    "description": "Juice 1 is a design model from MagicPath. Given a prompt describing a page, and optionally up to four reference images such as screenshots or logos, it returns one complete...",
+    "supports_image": true,
+    "context_length": 32000,
+    "inputs": [
+      "text",
+      "image"
+    ],
+    "outputs": [
+      "text"
+    ]
+  },
+  "qwen3.8-flash-next": {
+    "provider": "qwen",
+    "name": "Qwen: Qwen3.8 Flash Next",
+    "description": "Qwen3.8-Flash-Next is the open-weight multimodal reasoning model from Alibaba's Qwen team that the hosted Qwen3.8 Flash is built on. It accepts text, image, and video input and has a native...",
+    "supports_image": true,
+    "context_length": 262144,
+    "inputs": [
+      "text",
+      "image",
+      "video"
+    ],
+    "outputs": [
+      "text"
+    ]
+  },
+  "toolcall-fast": {
+    "provider": "scaledown",
+    "name": "ScaleDown: Toolcall Fast (free)",
+    "description": "Toolcall-Fast is the same Constrained Decoding Model (CDM) as ScaleDown Toolcall, with input capped at 100k tokens so it responds with lower latency. It is constrained to the tools you...",
+    "supports_image": false,
+    "context_length": 100000,
+    "inputs": [
+      "text"
+    ],
+    "outputs": [
+      "text"
+    ]
+  },
   "deepseek-v4.1-flash-1214": {
     "provider": "deepseek",
     "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
@@ -46,7 +103,7 @@
   },
   "muse-ember-1.1": {
     "provider": "meta",
-    "name": "Meta: Muse Ember 1.1 (free)",
+    "name": "Meta: Muse Ember 1.1",
     "description": "Muse Ember 1.1 is a lightweight execution model from Meta and the successor to [Muse Ember](/meta/muse-ember). It is suited for high-volume coding and agent work, such as coding subtasks, document...",
     "supports_image": true,
     "context_length": 1048576,
