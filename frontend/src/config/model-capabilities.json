@@ -5107,7 +5107,7 @@
   "auto": {
     "provider": "openrouter",
     "name": "Auto Router",
-    "description": "Auto is OpenRouter’s flagship model router, built for general-purpose usage. It adapts to each request, choosing cost-optimal models and adjusting reasoning effort. It balances task difficulty, benchmark results, live prices,...",
+    "description": "Auto is OpenRouter’s flagship model router, built for general-purpose usage. Each request bills at the routed model's rate (API pricing shows -1). It adapts to each request, choosing cost-optimal models...",
     "supports_image": true,
     "context_length": 2000000,
     "inputs": [
@@ -5125,7 +5125,7 @@
   "auto-code": {
     "provider": "openrouter",
     "name": "Auto Code",
-    "description": "Auto Code is OpenRouter’s router built specifically for coding agents and harnesses. It uses the same routing engine as the [Auto Router](https://openrouter.ai/openrouter/auto), with every request treated as part of an...",
+    "description": "Auto Code is OpenRouter’s router built specifically for coding agents and harnesses. Each request bills at the routed model's rate (API pricing shows -1). It uses the same routing engine...",
     "supports_image": true,
     "context_length": 2000000,
     "inputs": [
@@ -5173,7 +5173,7 @@
   "auto-beta": {
     "provider": "openrouter",
     "name": "Auto Router (Beta)",
-    "description": "The experimental version of our Auto Router where we test new improvements. Use it to get the latest and greatest version of our general purpose auto router, but expect beta...",
+    "description": "The experimental version of our Auto Router where we test new improvements. Each request bills at the routed model's rate (API pricing shows -1). Use it to get the latest...",
     "supports_image": true,
     "context_length": 2000000,
     "inputs": [
@@ -5191,7 +5191,7 @@
   "fusion": {
     "provider": "openrouter",
     "name": "OpenRouter: Fusion",
-    "description": "Fusion turns your prompt into a small multi-model deliberation. A panel of expert models (see below) analyzes your prompt in parallel with web search and web fetch enabled, then a...",
+    "description": "Fusion turns your prompt into a small multi-model deliberation. Each request bills at the rates of the models it calls (API pricing shows -1). A panel of expert models (see...",
     "supports_image": false,
     "context_length": 1000000,
     "inputs": [
@@ -5204,7 +5204,7 @@
   "pareto-code": {
     "provider": "openrouter",
     "name": "Pareto Code Router",
-    "description": "The Pareto Router maintains a tiered shortlist of strong coding models, ranked by [Artificial Analysis](https://artificialanalysis.ai/) coding percentiles. Set min_coding_score between 0 and 1 on the [pareto-router plugin](https://openrouter.ai/docs/guides/routing/routers/pareto-router#the-min_coding_score-parameter) to control how...",
+    "description": "The Pareto Router maintains a tiered shortlist of strong coding models, ranked by [Artificial Analysis](https://artificialanalysis.ai/) coding percentiles. Each request bills at the routed model's rate (API pricing shows -1). Set...",
     "supports_image": false,
     "context_length": 2000000,
     "inputs": [
