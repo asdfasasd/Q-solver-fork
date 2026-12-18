@@ -1,4 +1,32 @@
 {
+  "mistral-5-flash": {
+    "provider": "mistralai",
+    "name": "Mistral: Mistral 5 Flash",
+    "description": "Mistral 5 Flash aka NemoChonk is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic workloads. It offers a 1M-token context window...",
+    "supports_image": true,
+    "context_length": 1048576,
+    "inputs": [
+      "text",
+      "image"
+    ],
+    "outputs": [
+      "text"
+    ]
+  },
+  "mistral-5-nano": {
+    "provider": "mistralai",
+    "name": "Mistral: Mistral 5 Nano",
+    "description": "Mistral 5 Nano aka NemoChonk is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic workloads in latency-sensitive scenarios. It offers a...",
+    "supports_image": true,
+    "context_length": 1048576,
+    "inputs": [
+      "text",
+      "image"
+    ],
+    "outputs": [
+      "text"
+    ]
+  },
   "lyria-4": {
     "provider": "google",
     "name": "Google: Lyria 4",
@@ -28,21 +56,6 @@
       "text"
     ]
   },
-  "qwen3.8-flash-next": {
-    "provider": "qwen",
-    "name": "Qwen: Qwen3.8 Flash Next",
-    "description": "Qwen3.8-Flash-Next is the open-weight multimodal reasoning model from Alibaba's Qwen team that the hosted Qwen3.8 Flash is built on. It accepts text, image, and video input and has a native...",
-    "supports_image": true,
-    "context_length": 262144,
-    "inputs": [
-      "text",
-      "image",
-      "video"
-    ],
-    "outputs": [
-      "text"
-    ]
-  },
   "toolcall-fast": {
     "provider": "scaledown",
     "name": "ScaleDown: Toolcall Fast (free)",
@@ -58,7 +71,7 @@
   },
   "deepseek-v4.1-flash-1214": {
     "provider": "deepseek",
-    "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+    "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)",
     "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
     "supports_image": true,
     "context_length": 1048576,
@@ -138,7 +151,7 @@
     "name": "MiniMax: MiniMax M4",
     "description": "MiniMax M4 is a flagship open-weight multimodal reasoning model from MiniMax, with 66B active / 2.74T total parameters. It is suited for demanding agentic workloads, including complex software engineering, long-horizon...",
     "supports_image": true,
-    "context_length": 1000000,
+    "context_length": 1048576,
     "inputs": [
       "text",
       "image",
@@ -1645,22 +1658,6 @@
       "text"
     ]
   },
-  "muse-spark-1.3-contributor": {
-    "provider": "meta",
-    "name": "Meta: Muse Spark 1.3 Contributor",
-    "description": "Muse Spark 1.3 Contributor is the cost-efficient contributor tier of Meta’s multimodal reasoning model for experimentation, learning, and early-stage agentic, multi-agent, and coding workflows. It is designed to track information...",
-    "supports_image": true,
-    "context_length": 1048576,
-    "inputs": [
-      "text",
-      "image",
-      "video",
-      "file"
-    ],
-    "outputs": [
-      "text"
-    ]
-  },
   "muse-spark-1.3": {
     "provider": "meta",
     "name": "Meta: Muse Spark 1.3",
@@ -1762,22 +1759,6 @@
       "text",
       "image",
       "video"
-    ],
-    "outputs": [
-      "text"
-    ]
-  },
-  "muse-spark-1.2-contributor": {
-    "provider": "meta",
-    "name": "Meta: Muse Spark 1.2 Contributor",
-    "description": "Muse Spark 1.2 contributor tier is a reasoning model from Meta designed for developers who want to start building at an even lower cost. It’s meaningfully cheaper than Muse Spark...",
-    "supports_image": true,
-    "context_length": 1048576,
-    "inputs": [
-      "text",
-      "image",
-      "video",
-      "file"
     ],
     "outputs": [
       "text"
@@ -4369,10 +4350,10 @@
   },
   "morph-v3-fast": {
     "provider": "morph",
-    "name": "Morph: Morph V3 Fast (batch)",
+    "name": "Morph: Morph V3 Fast",
     "description": "Morph's fastest apply model for code edits. ~10,500 tokens/sec with 96% accuracy for rapid code transformations. The model requires the prompt to be in the following format: <instruction>{instruction}</instruction> <code>{initial_code}</code> <update>{edit_snippet}</update>...",
     "supports_image": false,
-    "context_length": 81920,
+    "context_length": 262144,
     "inputs": [
       "text"
     ],
