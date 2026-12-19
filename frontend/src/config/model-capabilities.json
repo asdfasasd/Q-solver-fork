@@ -1,4 +1,38 @@
 {
+  "gemini-helium-latest": {
+    "provider": "~google",
+    "name": "Google: Gemini Helium Latest",
+    "description": "This model always redirects to the latest model in the Gemini Helium family.",
+    "supports_image": true,
+    "context_length": 1048576,
+    "inputs": [
+      "audio",
+      "file",
+      "image",
+      "text",
+      "video"
+    ],
+    "outputs": [
+      "text"
+    ]
+  },
+  "gemini-helium": {
+    "provider": "google",
+    "name": "Google: Gemini Helium (batch)",
+    "description": "Gemini Helium is Google’s successor to Gemini Hydrogen. It accepts text, images, audio, PDFs and video and generates text. It supports reasoning, function calling, JSON Schema outputs and Google Search.",
+    "supports_image": true,
+    "context_length": 1048576,
+    "inputs": [
+      "audio",
+      "file",
+      "image",
+      "text",
+      "video"
+    ],
+    "outputs": [
+      "text"
+    ]
+  },
   "mistral-5-flash": {
     "provider": "mistralai",
     "name": "Mistral: Mistral 5 Flash",
@@ -19,6 +53,20 @@
     "description": "Mistral 5 Nano aka NemoChonk is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic workloads in latency-sensitive scenarios. It offers a...",
     "supports_image": true,
     "context_length": 1048576,
+    "inputs": [
+      "text",
+      "image"
+    ],
+    "outputs": [
+      "text"
+    ]
+  },
+  "nex-ic": {
+    "provider": "nex-agi",
+    "name": "Nex AGI: Nex-IC",
+    "description": "Nex-IC is a multimodal agentic model from Nex-AGI, built on [DeepSeek-V4.1-Flash-1017](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017) for the semiconductor industry. Engineered to drive circuit simulators and EDA tools in long-horizon workflows, it supports analog circuit...",
+    "supports_image": true,
+    "context_length": 262144,
     "inputs": [
       "text",
       "image"
@@ -223,23 +271,6 @@
     "context_length": 1000000,
     "inputs": [
       "text"
-    ],
-    "outputs": [
-      "text"
-    ]
-  },
-  "gemini-hydrogen-latest": {
-    "provider": "~google",
-    "name": "Google: Gemini Hydrogen Latest",
-    "description": "This model always redirects to the latest model in the Gemini Hydrogen family.",
-    "supports_image": true,
-    "context_length": 1048576,
-    "inputs": [
-      "audio",
-      "file",
-      "image",
-      "text",
-      "video"
     ],
     "outputs": [
       "text"
@@ -2137,7 +2168,7 @@
   },
   "kimi-k3": {
     "provider": "moonshotai",
-    "name": "MoonshotAI: Kimi K3 (batch)",
+    "name": "MoonshotAI: Kimi K3 (TEE)",
     "description": "Kimi K3 is a 2.8T parameter open-weight multimodal reasoning model from Moonshot AI. It is suited for complex coding, knowledge work, and long-horizon agentic workflows, and is particularly strong at...",
     "supports_image": true,
     "context_length": 1048576,
@@ -2687,7 +2718,7 @@
   },
   "kimi-latest": {
     "provider": "~moonshotai",
-    "name": "MoonshotAI: Kimi Latest",
+    "name": "MoonshotAI: Kimi Latest (TEE)",
     "description": "This model always redirects to the latest model in the Kimi family.",
     "supports_image": true,
     "context_length": 1048576,
@@ -2941,7 +2972,7 @@
     "name": "Google: Gemma 4 31B (TEE)",
     "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function...",
     "supports_image": true,
-    "context_length": 131072,
+    "context_length": 262144,
     "inputs": [
       "image",
       "text",
@@ -3108,19 +3139,6 @@
     "inputs": [
       "text",
       "image"
-    ],
-    "outputs": [
-      "text"
-    ]
-  },
-  "glm-5-turbo": {
-    "provider": "z-ai",
-    "name": "Z.ai: GLM 5 Turbo",
-    "description": "GLM-5 Turbo is a new model from Z.ai designed for fast inference and strong performance in agent-driven environments such as OpenClaw scenarios. It is deeply optimized for real-world agent workflows...",
-    "supports_image": false,
-    "context_length": 202752,
-    "inputs": [
-      "text"
     ],
     "outputs": [
       "text"
@@ -4086,20 +4104,6 @@
       "text"
     ]
   },
-  "glm-4.5v": {
-    "provider": "z-ai",
-    "name": "Z.ai: GLM 4.5V",
-    "description": "GLM-4.5V is a vision-language foundation model for multimodal agent applications. Built on a Mixture-of-Experts (MoE) architecture with 106B parameters and 12B activated parameters, it achieves state-of-the-art results in video understanding,...",
-    "supports_image": true,
-    "context_length": 65536,
-    "inputs": [
-      "text",
-      "image"
-    ],
-    "outputs": [
-      "text"
-    ]
-  },
   "gpt-5": {
     "provider": "openai",
     "name": "OpenAI: GPT-5",
@@ -4219,19 +4223,6 @@
     "description": "Qwen3-30B-A3B-Instruct-2507 is a 30.5B-parameter mixture-of-experts language model from Qwen, with 3.3B active parameters per inference. It operates in non-thinking mode and is designed for high-quality instruction following, multilingual understanding, and...",
     "supports_image": false,
     "context_length": 262144,
-    "inputs": [
-      "text"
-    ],
-    "outputs": [
-      "text"
-    ]
-  },
-  "glm-4.5": {
-    "provider": "z-ai",
-    "name": "Z.ai: GLM 4.5",
-    "description": "GLM-4.5 is our latest flagship foundation model, purpose-built for agent-based applications. It leverages a Mixture-of-Experts (MoE) architecture and supports a context length of up to 128k tokens. GLM-4.5 delivers significantly...",
-    "supports_image": false,
-    "context_length": 131072,
     "inputs": [
       "text"
     ],
