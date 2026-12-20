@@ -1,4 +1,32 @@
 {
+  "intellect-4": {
+    "provider": "prime-intellect",
+    "name": "Prime Intellect: INTELLECT-4 (free)",
+    "description": "INTELLECT-4 is a 284B-parameter Mixture-of-Experts model (13B active) from Prime Intellect, post-trained from DeepSeek-V4-Flash-Base for long-running agentic work. It is trained as a recursive language model: it acts by writing...",
+    "supports_image": false,
+    "context_length": 1048576,
+    "inputs": [
+      "text"
+    ],
+    "outputs": [
+      "text"
+    ]
+  },
+  "muse-glimmer-1.5": {
+    "provider": "meta",
+    "name": "Meta: Muse Glimmer 1.5",
+    "description": "Muse Glimmer 1.5 is a 30B dense, open-weight multimodal model from Meta Superintelligence Labs, built for agentic and coding workflows that run locally on a single consumer GPU. Compared with...",
+    "supports_image": true,
+    "context_length": 1048576,
+    "inputs": [
+      "text",
+      "image",
+      "video"
+    ],
+    "outputs": [
+      "text"
+    ]
+  },
   "gemini-helium-latest": {
     "provider": "~google",
     "name": "Google: Gemini Helium Latest",
