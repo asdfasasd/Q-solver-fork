@@ -662,10 +662,10 @@
   },
   "inkling-2-small": {
     "provider": "thinkingmachines",
-    "name": "Thinking Machines: Inkling 2 Small",
+    "name": "Thinking Machines: Inkling 2 Small (TEE)",
     "description": "Inkling 2 Small is an open-weight multimodal mixture-of-experts reasoning model from Thinking Machines Lab, with 17B active parameters out of 594B total. It is the first model in the second...",
     "supports_image": true,
-    "context_length": 1048576,
+    "context_length": 524288,
     "inputs": [
       "text",
       "image"
