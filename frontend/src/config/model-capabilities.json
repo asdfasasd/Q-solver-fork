@@ -1,4 +1,62 @@
 {
+  "gpt-6.2-cyber": {
+    "provider": "openai",
+    "name": "OpenAI: GPT-6.2 Cyber",
+    "description": "GPT-6.2 Cyber is a reasoning model from OpenAI for authorized security research. It can help maintainers review code, write patches, and verify that fixes address reported vulnerabilities. Access is limited...",
+    "supports_image": false,
+    "context_length": 1050000,
+    "inputs": [
+      "text"
+    ],
+    "outputs": [
+      "text"
+    ]
+  },
+  "claude-opus-5.6": {
+    "provider": "anthropic",
+    "name": "Anthropic: Claude Opus 5.6",
+    "description": "Claude Opus 5.6 is Anthropic's flagship model for demanding reasoning, coding, and long-horizon agentic work, succeeding Claude Opus 5.5 at the same price. Anthropic reports a large jump in coding,...",
+    "supports_image": true,
+    "context_length": 1000000,
+    "inputs": [
+      "text",
+      "image",
+      "file"
+    ],
+    "outputs": [
+      "text"
+    ]
+  },
+  "claude-sonnet-5.6": {
+    "provider": "anthropic",
+    "name": "Anthropic: Claude Sonnet 5.6",
+    "description": "Claude Sonnet 5.6 is Anthropic's Sonnet-class model for high-volume coding, agentic, and everyday knowledge work, succeeding Claude Sonnet 5.5 at the same per-token price. Anthropic reports it is more intelligent...",
+    "supports_image": true,
+    "context_length": 1000000,
+    "inputs": [
+      "text",
+      "image",
+      "file"
+    ],
+    "outputs": [
+      "text"
+    ]
+  },
+  "subq-savant-1.5": {
+    "provider": "subquadratic",
+    "name": "Subquadratic: SubQ Savant 1.5",
+    "description": "SubQ Savant 1.5 is a long-context reasoning model from Subquadratic. It can trace dependencies across a codebase, answer questions about large document collections, and call tools over multiple steps to...",
+    "supports_image": true,
+    "context_length": 4194304,
+    "inputs": [
+      "text",
+      "image",
+      "file"
+    ],
+    "outputs": [
+      "text"
+    ]
+  },
   "intellect-4": {
     "provider": "prime-intellect",
     "name": "Prime Intellect: INTELLECT-4 (free)",
@@ -340,7 +398,7 @@
   },
   "kimi-pro-latest": {
     "provider": "~moonshotai",
-    "name": "MoonshotAI: Kimi Pro Latest",
+    "name": "MoonshotAI: Kimi Pro Latest (TEE)",
     "description": "This model always redirects to the latest model in the Kimi Pro family.",
     "supports_image": true,
     "context_length": 1048576,
@@ -924,7 +982,7 @@
   },
   "kimi-k3.1-pro": {
     "provider": "moonshotai",
-    "name": "MoonshotAI: Kimi K3.1 Pro (batch)",
+    "name": "MoonshotAI: Kimi K3.1 Pro (TEE)",
     "description": "Kimi K3.1 Pro is Moonshot AI's flagship open-weight multimodal reasoning model and a post-trained successor to Kimi K3, with a 1M-token context window. It is built for long-horizon coding, 3D...",
     "supports_image": true,
     "context_length": 1048576,
@@ -1865,7 +1923,7 @@
   },
   "glm-latest": {
     "provider": "~z-ai",
-    "name": "Z.ai: GLM Latest (free)",
+    "name": "Z.ai: GLM Latest (TEE)",
     "description": "This model always redirects to the latest GLM model from Z.ai.",
     "supports_image": false,
     "context_length": 1048576,
@@ -1891,7 +1949,7 @@
   },
   "glm-5.3": {
     "provider": "z-ai",
-    "name": "Z.ai: GLM 5.3 (free)",
+    "name": "Z.ai: GLM 5.3 (TEE)",
     "description": "GLM-5.3 is a large-scale reasoning model from Z.ai, built for complex software engineering and long-horizon agent tasks. It supports text input and output with a 1M-token context window, and improves...",
     "supports_image": false,
     "context_length": 1048576,
