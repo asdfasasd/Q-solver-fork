@@ -14,7 +14,7 @@
   },
   "claude-opus-5.6": {
     "provider": "anthropic",
-    "name": "Anthropic: Claude Opus 5.6",
+    "name": "Anthropic: Claude Opus 5.6 (batch)",
     "description": "Claude Opus 5.6 is Anthropic's flagship model for demanding reasoning, coding, and long-horizon agentic work, succeeding Claude Opus 5.5 at the same price. Anthropic reports a large jump in coding,...",
     "supports_image": true,
     "context_length": 1000000,
@@ -29,7 +29,7 @@
   },
   "claude-sonnet-5.6": {
     "provider": "anthropic",
-    "name": "Anthropic: Claude Sonnet 5.6",
+    "name": "Anthropic: Claude Sonnet 5.6 (batch)",
     "description": "Claude Sonnet 5.6 is Anthropic's Sonnet-class model for high-volume coding, agentic, and everyday knowledge work, succeeding Claude Sonnet 5.5 at the same per-token price. Anthropic reports it is more intelligent...",
     "supports_image": true,
     "context_length": 1000000,
@@ -190,19 +190,6 @@
       "text"
     ]
   },
-  "toolcall-fast": {
-    "provider": "scaledown",
-    "name": "ScaleDown: Toolcall Fast (free)",
-    "description": "Toolcall-Fast is the same Constrained Decoding Model (CDM) as ScaleDown Toolcall, with input capped at 100k tokens so it responds with lower latency. It is constrained to the tools you...",
-    "supports_image": false,
-    "context_length": 100000,
-    "inputs": [
-      "text"
-    ],
-    "outputs": [
-      "text"
-    ]
-  },
   "deepseek-v4.1-flash-1214": {
     "provider": "deepseek",
     "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)",
@@ -235,7 +222,7 @@
   },
   "gemini-nano-banana-3": {
     "provider": "google",
-    "name": "Google: Nano Banana 3",
+    "name": "Google: Nano Banana 3 (batch)",
     "description": "Nano Banana 3 (Gemini Nano Banana 3) is Google's image generation and editing model, succeeding Nano Banana 2.1. It accepts text and image inputs and returns images with optional text....",
     "supports_image": true,
     "context_length": 131072,
@@ -938,7 +925,7 @@
   },
   "particle-1": {
     "provider": "particle-ai",
-    "name": "Particle AI: Particle-1",
+    "name": "Particle AI: Particle-1 (free)",
     "description": "Particle-1 is a token-efficient agentic coding model from Particle AI, post-trained on DeepSeek V4.1 Flash. It is suited for software engineering work such as terminal workflows, codebase changes, and data...",
     "supports_image": true,
     "context_length": 1048576,
@@ -2185,19 +2172,6 @@
       "text",
       "image",
       "file"
-    ],
-    "outputs": [
-      "text"
-    ]
-  },
-  "ling-3.0-flash": {
-    "provider": "inclusionai",
-    "name": "inclusionAI: Ling 3.0 Flash",
-    "description": "*Ling-3.0-flash* is a *124B-parameter Mixture-of-Experts (MoE) model*, with approximately *5.1B parameters activated per token*. The model is designed with *token efficiency and production-scale agentic inference* as key priorities, enabling developers...",
-    "supports_image": false,
-    "context_length": 262144,
-    "inputs": [
-      "text"
     ],
     "outputs": [
       "text"
@@ -3685,19 +3659,6 @@
       "text"
     ]
   },
-  "nemotron-3-nano-30b-a3b": {
-    "provider": "nvidia",
-    "name": "NVIDIA: Nemotron 3 Nano 30B A3B",
-    "description": "NVIDIA Nemotron 3 Nano 30B A3B is a small language MoE model with highest compute efficiency and accuracy for developers to build specialized agentic AI systems. The model is fully...",
-    "supports_image": false,
-    "context_length": 262144,
-    "inputs": [
-      "text"
-    ],
-    "outputs": [
-      "text"
-    ]
-  },
   "gpt-5.2-chat": {
     "provider": "openai",
     "name": "OpenAI: GPT-5.2 Chat",
@@ -4157,19 +4118,6 @@
     "description": "Qwen3-Next-80B-A3B-Instruct is an instruction-tuned chat model in the Qwen3-Next series optimized for fast, stable responses without “thinking” traces. It targets complex tasks across reasoning, code generation, knowledge QA, and multilingual...",
     "supports_image": false,
     "context_length": 262144,
-    "inputs": [
-      "text"
-    ],
-    "outputs": [
-      "text"
-    ]
-  },
-  "hermes-4-405b": {
-    "provider": "nousresearch",
-    "name": "Nous: Hermes 4 405B",
-    "description": "Hermes 4 is a large-scale reasoning model built on Meta-Llama-3.1-405B and released by Nous Research. It introduces a hybrid reasoning mode, where the model can choose to deliberate internally with...",
-    "supports_image": false,
-    "context_length": 131072,
     "inputs": [
       "text"
     ],
