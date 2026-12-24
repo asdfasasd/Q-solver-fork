@@ -1,4 +1,18 @@
 {
+  "hy4.1-flash": {
+    "provider": "tencent",
+    "name": "Tencent: Hy4.1 flash",
+    "description": "Hy4.1 flash is an open-weight multimodal reasoning model from Tencent, with 12B active parameters, roughly a quarter of the flagship [Hy4](https://openrouter.ai/tencent/hy4). It accepts text and image input, has a 1M-token...",
+    "supports_image": true,
+    "context_length": 1048576,
+    "inputs": [
+      "text",
+      "image"
+    ],
+    "outputs": [
+      "text"
+    ]
+  },
   "gpt-6.2-cyber": {
     "provider": "openai",
     "name": "OpenAI: GPT-6.2 Cyber",
@@ -185,6 +199,19 @@
     "inputs": [
       "text",
       "image"
+    ],
+    "outputs": [
+      "text"
+    ]
+  },
+  "toolcall-fast": {
+    "provider": "scaledown",
+    "name": "ScaleDown: Toolcall Fast",
+    "description": "Toolcall-Fast is the same Constrained Decoding Model (CDM) as ScaleDown Toolcall, with input capped at 100k tokens so it responds with lower latency. It is constrained to the tools you...",
+    "supports_image": false,
+    "context_length": 100000,
+    "inputs": [
+      "text"
     ],
     "outputs": [
       "text"
