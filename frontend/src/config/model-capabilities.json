@@ -16,7 +16,7 @@
   },
   "hy4.1-flash": {
     "provider": "tencent",
-    "name": "Tencent: Hy4.1 flash",
+    "name": "Tencent: Hy4.1 flash (TEE)",
     "description": "Hy4.1 flash is an open-weight multimodal reasoning model from Tencent, with 12B active parameters, roughly a quarter of the flagship [Hy4](https://openrouter.ai/tencent/hy4). It accepts text and image input, has a 1M-token...",
     "supports_image": true,
     "context_length": 1048576,
@@ -2270,7 +2270,7 @@
   },
   "kimi-k3": {
     "provider": "moonshotai",
-    "name": "MoonshotAI: Kimi K3 (TEE)",
+    "name": "MoonshotAI: Kimi K3 (batch)",
     "description": "Kimi K3 is a 2.8T parameter open-weight multimodal reasoning model from Moonshot AI. It is suited for complex coding, knowledge work, and long-horizon agentic workflows, and is particularly strong at...",
     "supports_image": true,
     "context_length": 1048576,
@@ -2820,7 +2820,7 @@
   },
   "kimi-latest": {
     "provider": "~moonshotai",
-    "name": "MoonshotAI: Kimi Latest (TEE)",
+    "name": "MoonshotAI: Kimi Latest",
     "description": "This model always redirects to the latest model in the Kimi family.",
     "supports_image": true,
     "context_length": 1048576,
@@ -3576,7 +3576,7 @@
   },
   "qwen3-coder-next": {
     "provider": "qwen",
-    "name": "Qwen: Qwen3 Coder Next",
+    "name": "Qwen: Qwen3 Coder Next (TEE)",
     "description": "Qwen3-Coder-Next is an open-weight causal language model optimized for coding agents and local development workflows. It uses a sparse MoE design with 80B total parameters and only 3B activated per...",
     "supports_image": false,
     "context_length": 262144,
@@ -3863,7 +3863,7 @@
   },
   "deepseek-v3.2": {
     "provider": "deepseek",
-    "name": "DeepSeek: DeepSeek V3.2",
+    "name": "DeepSeek: DeepSeek V3.2 (TEE)",
     "description": "DeepSeek-V3.2 is a large language model designed to harmonize high computational efficiency with strong reasoning and agentic tool-use performance. It introduces DeepSeek Sparse Attention (DSA), a fine-grained sparse attention mechanism...",
     "supports_image": false,
     "context_length": 163840,
@@ -4035,7 +4035,7 @@
   },
   "qwen3-vl-30b-a3b-instruct": {
     "provider": "qwen",
-    "name": "Qwen: Qwen3 VL 30B A3B Instruct",
+    "name": "Qwen: Qwen3 VL 30B A3B Instruct (TEE)",
     "description": "Qwen3-VL-30B-A3B-Instruct is a multimodal model that unifies strong text generation with visual understanding for images and videos. Its Instruct variant optimizes instruction-following for general multimodal tasks. It excels in perception...",
     "supports_image": true,
     "context_length": 262144,
@@ -4227,7 +4227,7 @@
   },
   "gpt-oss-120b": {
     "provider": "openai",
-    "name": "OpenAI: gpt-oss-120b (batch)",
+    "name": "OpenAI: gpt-oss-120b (TEE)",
     "description": "gpt-oss-120b is an open-weight, 117B-parameter Mixture-of-Experts (MoE) language model from OpenAI designed for high-reasoning, agentic, and general-purpose production use cases. It activates 5.1B parameters per forward pass and is optimized...",
     "supports_image": false,
     "context_length": 131072,
@@ -4295,7 +4295,7 @@
   },
   "qwen3-30b-a3b-instruct-2507": {
     "provider": "qwen",
-    "name": "Qwen: Qwen3 30B A3B Instruct 2507",
+    "name": "Qwen: Qwen3 30B A3B Instruct 2507 (TEE)",
     "description": "Qwen3-30B-A3B-Instruct-2507 is a 30.5B-parameter mixture-of-experts language model from Qwen, with 3.3B active parameters per inference. It operates in non-thinking mode and is designed for high-quality instruction following, multilingual understanding, and...",
     "supports_image": false,
     "context_length": 262144,
@@ -5055,7 +5055,7 @@
   },
   "mistral-nemo": {
     "provider": "mistralai",
-    "name": "Mistral: Mistral Nemo",
+    "name": "Mistral: Mistral Nemo (TEE)",
     "description": "A 12B parameter model with a 128k token context length built by Mistral in collaboration with NVIDIA. The model is multilingual, supporting English, French, German, Spanish, Italian, Portuguese, Chinese, Japanese,...",
     "supports_image": false,
     "context_length": 131072,
