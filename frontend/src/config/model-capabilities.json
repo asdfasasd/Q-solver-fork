@@ -101,7 +101,7 @@
   },
   "muse-glimmer-1.5": {
     "provider": "meta",
-    "name": "Meta: Muse Glimmer 1.5",
+    "name": "Meta: Muse Glimmer 1.5 (TEE)",
     "description": "Muse Glimmer 1.5 is a 30B dense, open-weight multimodal model from Meta Superintelligence Labs, built for agentic and coding workflows that run locally on a single consumer GPU. Compared with...",
     "supports_image": true,
     "context_length": 1048576,
