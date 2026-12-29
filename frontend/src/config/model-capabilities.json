@@ -3319,23 +3319,6 @@
       "text"
     ]
   },
-  "gemini-3.1-flash-lite-preview": {
-    "provider": "google",
-    "name": "Google: Gemini 3.1 Flash Lite Preview",
-    "description": "Gemini 3.1 Flash Lite Preview is Google's high-efficiency model optimized for high-volume use cases. It outperforms Gemini 2.5 Flash Lite on overall quality and approaches Gemini 2.5 Flash performance across...",
-    "supports_image": true,
-    "context_length": 1048576,
-    "inputs": [
-      "text",
-      "image",
-      "video",
-      "file",
-      "audio"
-    ],
-    "outputs": [
-      "text"
-    ]
-  },
   "seed-2.0-mini": {
     "provider": "bytedance-seed",
     "name": "ByteDance Seed: Seed-2.0-Mini",
@@ -3348,21 +3331,6 @@
       "video"
     ],
     "outputs": [
-      "text"
-    ]
-  },
-  "gemini-3.1-flash-image-preview": {
-    "provider": "google",
-    "name": "Google: Nano Banana 2 (Gemini 3.1 Flash Image Preview)",
-    "description": "Gemini 3.1 Flash Image Preview, a.k.a. \"Nano Banana 2,\" is Google’s latest state of the art image generation and editing model, delivering Pro-level visual quality at Flash speed. It combines...",
-    "supports_image": true,
-    "context_length": 65536,
-    "inputs": [
-      "image",
-      "text"
-    ],
-    "outputs": [
-      "image",
       "text"
     ]
   },
@@ -3889,21 +3857,6 @@
       "text"
     ]
   },
-  "gemini-3-pro-image-preview": {
-    "provider": "google",
-    "name": "Google: Nano Banana Pro (Gemini 3 Pro Image Preview)",
-    "description": "Nano Banana Pro is Google’s most advanced image-generation and editing model, built on Gemini 3 Pro. It extends the original Nano Banana with significantly improved multimodal reasoning, real-world grounding, and...",
-    "supports_image": true,
-    "context_length": 65536,
-    "inputs": [
-      "image",
-      "text"
-    ],
-    "outputs": [
-      "image",
-      "text"
-    ]
-  },
   "gpt-5.1": {
     "provider": "openai",
     "name": "OpenAI: GPT-5.1 (batch)",
@@ -4253,7 +4206,7 @@
   },
   "claude-opus-4.1": {
     "provider": "anthropic",
-    "name": "Anthropic: Claude Opus 4.1 (batch)",
+    "name": "Anthropic: Claude Opus 4.1",
     "description": "Claude Opus 4.1 is an updated version of Anthropic’s flagship model, offering improved performance in coding, reasoning, and agentic tasks. It achieves 74.5% on SWE-bench Verified and shows notable gains...",
     "supports_image": true,
     "context_length": 200000,
@@ -4437,22 +4390,6 @@
     "inputs": [
       "image",
       "text"
-    ],
-    "outputs": [
-      "text"
-    ]
-  },
-  "gemini-2.5-pro-preview": {
-    "provider": "google",
-    "name": "Google: Gemini 2.5 Pro Preview 06-05",
-    "description": "Gemini 2.5 Pro is Google’s state-of-the-art AI model designed for advanced reasoning, coding, mathematics, and scientific tasks. It employs “thinking” capabilities, enabling it to reason through responses with enhanced accuracy...",
-    "supports_image": true,
-    "context_length": 1048576,
-    "inputs": [
-      "file",
-      "image",
-      "text",
-      "audio"
     ],
     "outputs": [
       "text"
