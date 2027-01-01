@@ -352,10 +352,10 @@
   },
   "glm-5.4": {
     "provider": "z-ai",
-    "name": "Z.ai: GLM 5.4",
+    "name": "Z.ai: GLM 5.4 (TEE)",
     "description": "GLM-5.4 is Z.ai's first flagship model with native vision capabilities, featuring Z.ai's first Loop Transformer architecture with enhanced reasoning and generalized coding capabilities.",
     "supports_image": true,
-    "context_length": 1048576,
+    "context_length": 262144,
     "inputs": [
       "text",
       "image",
@@ -1954,10 +1954,12 @@
     "provider": "~z-ai",
     "name": "Z.ai: GLM Latest (TEE)",
     "description": "This model always redirects to the latest GLM model from Z.ai.",
-    "supports_image": false,
-    "context_length": 1048576,
+    "supports_image": true,
+    "context_length": 262144,
     "inputs": [
-      "text"
+      "text",
+      "image",
+      "video"
     ],
     "outputs": [
       "text"
@@ -4219,20 +4221,6 @@
       "text"
     ]
   },
-  "codestral-2508": {
-    "provider": "mistralai",
-    "name": "Mistral: Codestral 2508 (batch)",
-    "description": "Mistral's cutting-edge language model for coding released end of July 2025. Codestral specializes in low-latency, high-frequency tasks such as fill-in-the-middle (FIM), code correction and test generation.\n\n[Blog Post](https://mistral.ai/news/codestral-25-08)",
-    "supports_image": false,
-    "context_length": 256000,
-    "inputs": [
-      "text",
-      "file"
-    ],
-    "outputs": [
-      "text"
-    ]
-  },
   "qwen3-coder-30b-a3b-instruct": {
     "provider": "qwen",
     "name": "Qwen: Qwen3 Coder 30B A3B Instruct",
@@ -4745,19 +4733,6 @@
     "inputs": [
       "text",
       "image"
-    ],
-    "outputs": [
-      "text"
-    ]
-  },
-  "phi-4": {
-    "provider": "microsoft",
-    "name": "Microsoft: Phi 4",
-    "description": "[Microsoft Research](/microsoft) Phi-4 is designed to perform well in complex reasoning tasks and can operate efficiently in situations with limited memory or where quick responses are needed. At 14 billion...",
-    "supports_image": false,
-    "context_length": 16384,
-    "inputs": [
-      "text"
     ],
     "outputs": [
       "text"
