@@ -1,4 +1,17 @@
 {
+  "river-1-base": {
+    "provider": "river",
+    "name": "River: River-1 Base",
+    "description": "River-1 Base is a pretrained base model, not a chat or instruction-tuned model. It predicts the continuation of raw text or code, so it won't reliably answer questions or follow...",
+    "supports_image": false,
+    "context_length": 1048576,
+    "inputs": [
+      "text"
+    ],
+    "outputs": [
+      "text"
+    ]
+  },
   "kimi-k3.2-flash": {
     "provider": "moonshotai",
     "name": "MoonshotAI: Kimi K3.2 Flash",
